@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+
+# Raw song library (377MB) is only needed locally to rebuild the database
+# (python build_db_chunk.py ...). The app ships with the precomputed
+# data/fingerprint_db_*.pkl instead, so this is NOT needed for deployment.
+songs/
+
+# intermediate indexing artifacts — not needed once data/fingerprint_db_*.pkl exists
+data/chunks/
+data/fingerprint_db.pkl
+build_db.log
+merge.log
